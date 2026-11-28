@@ -66,8 +66,7 @@ public sealed class LookBrickTests
 
             var studio = new StudioBricks(Path.Combine(Path.GetTempPath(), $"studio-{Guid.NewGuid():N}"),
                 PackagedPlugins.DefaultHosts, builtinDirectory: packages);
-            var catalog = BrickCatalog.Local([], studio.BuiltinDirectory, null, studio.ReservedCategoryPrefixes,
-                PackageScope.Studio);
+            var catalog = BrickCatalog.Local([], studio.BuiltinDirectory, null, studio.ReservedCategoryPrefixes);
 
             var looks = BrickCatalog.Filter(catalog, BrickFilter.BuiltIn, null, BrickCategoryFilter.Looks);
 
