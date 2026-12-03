@@ -11,6 +11,13 @@
   },
   "categories": ["gaya:look", "gaya:theme"],
   "keywords": ["look", "retro", "windows", "luna"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Windows XP look: Luna-style rounded controls with gradients" },
+      { "path": "screenshot-1.png", "caption": "Studio with the Windows XP look and Luna colors: scene tree, inspector and asset browser" },
+      { "path": "screenshot-2.png", "caption": "Build Profiles panel with Luna-style rounded fields and a blue title bar" }
+    ]
+  },
   "roles": {
     "tests": "Brick~/Tests"
   },

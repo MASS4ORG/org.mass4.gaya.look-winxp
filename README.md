@@ -2,6 +2,11 @@
 
 Luna-style rounded controls with glossy gradients for the Gaya Studio, with the Luna color theme.
 
+## Screenshots
+
+![Studio with the Windows XP look and Luna colors: scene tree, inspector and asset browser](Brick~/Presentation/screenshot-1.png)
+![Build Profiles panel with Luna-style rounded fields and a blue title bar](Brick~/Presentation/screenshot-2.png)
+
 Licensed under MIT. See `package.json` for version and engine compatibility.
 
 ## Install
